@@ -1,4 +1,4 @@
-Welcome to the New_PiSnap wiki!
+## Welcome to the New_PiSnap wiki!
 
 * **[PiSnap!](https://github.com/rasplay/New_PiSnap/tree/master/PiSnap)**
   - This software has been develop at the python for RaspberryPi GPIO control.
