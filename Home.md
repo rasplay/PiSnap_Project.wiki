@@ -2,7 +2,6 @@
 ```
 Snap! is like to scratch education platform.
 ```
-![Alt Text](http://i2.wp.com/www.rasplay.org/wp-content/uploads/Pisnap_3.png?resize=768%2C432)
 
 * **[PiSnap!](https://github.com/rasplay/New_PiSnap/tree/master/PiSnap)**
   - This software has been develop at the python for RaspberryPi GPIO control.
@@ -15,3 +14,19 @@ Snap! is like to scratch education platform.
 * **[PiSnapND!](https://github.com/rasplay/New_PiSnap/tree/master/PiSnapND)**
   - This software has been develop at the python for [NailDuino](https://github.com/rasplay/nail_duino) GPIO control on the RapberryPi.
   - About more install and how to use and description through [here](https://github.com/rasplay/New_PiSnap/tree/master/PiSnapND)
+
+![Alt Text](http://i2.wp.com/www.rasplay.org/wp-content/uploads/Pisnap_3.png?resize=768%2C432)
+
+
+***
+
+
+## Pi Snap Block Sample 
+
+### RC-Car block
+
+![Alt Text](https://github.com/rasplay/PiSnap/blob/master/image/PiSnap_RCCar.png) 
+
+#### Fruit Piano block
+
+![Alt Text](https://github.com/rasplay/PiSnap/blob/master/image/pi_piano_final.png)
