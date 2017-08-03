@@ -15,8 +15,6 @@ Snap! is like to scratch education platform.
   - This software has been develop at the python for [NailDuino](https://github.com/rasplay/nail_duino) GPIO control on the RapberryPi.
   - About more install and how to use and description through [here](https://github.com/rasplay/New_PiSnap/tree/master/PiSnapND)
 
-![Alt Text](http://i2.wp.com/www.rasplay.org/wp-content/uploads/Pisnap_3.png?resize=768%2C432)
-
 
 ***
 
