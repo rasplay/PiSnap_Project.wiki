@@ -1,7 +1,7 @@
 ## Welcome to the New_PiSnap wiki!
-
-#### Snap! is like to scratch education platform.
-
+```
+Snap! is like to scratch education platform.
+```
 ![Alt Text](http://i2.wp.com/www.rasplay.org/wp-content/uploads/Pisnap_3.png?resize=768%2C432)
 
 * **[PiSnap!](https://github.com/rasplay/New_PiSnap/tree/master/PiSnap)**
